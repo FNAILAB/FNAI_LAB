@@ -40,7 +40,7 @@
 
 /* News images. */
 .news-item{display:flex;flex-direction:column}
-.news-media{margin:20px 0 0;margin-top:auto;padding-top:20px}
+.news-media{margin:20px 0 0;padding-top:20px}
 figure.news-media img{max-height:110px;max-width:100%;width:auto;border-radius:8px}
 .carousel.news-media{padding-top:0;margin-top:20px;max-width:340px;width:100%}
 .carousel.news-media .carousel-track{aspect-ratio:3/4}
